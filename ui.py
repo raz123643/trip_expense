@@ -13,5 +13,5 @@ def read_expense_amount():
 def read_item():
     item = ""
     while item == "":
-        item = input("Item:")
+        item = input("For what item?")
     return item

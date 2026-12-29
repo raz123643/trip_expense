@@ -6,6 +6,7 @@ expenses =   {"avi":{"bus":45 , "chips":100},
          "dani":{"driver":150,"turtle":1000}}
 
 def main():
+    expenses = {}
     while True:
         menu()
         choice = int(input())
@@ -21,8 +22,8 @@ def main():
             show_total_expenses(expenses)
         elif choice == 6:
             handle_show_balance(expenses)       
-        elif choice == 7:
-            handle_show_settle_up(expenses)  
+        # elif choice == 7:
+            # handle_show_settle_up(expenses)  
         elif choice == 0:
             print("Goodbye")
             break

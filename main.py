@@ -1,4 +1,4 @@
-from trip import handle_add_expense, handle_remove_expense
+from trip import handle_add_expense, handle_remove_expense, handle_add_friend
 from ui import menu
 
 expenses =   {"avi":{"bus":45 , "chips":100}, 

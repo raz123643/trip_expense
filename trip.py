@@ -2,16 +2,16 @@
 from ui import read_expense_amount, read_name, read_item
 
 def handle_add_expense(expenses:dict):
-    name = input("Who paid?")
+    name = read_name()
     if not is_name_in_trip(name, expenses):
         print("Name not found")
         return
     item = read_item()
     price = read_expense_amount()
-    if item in dict[name]:
+    if item in expenses[name]:
         print("Expense already inserted")
     else:
-        dict[name][item] = price
+        expenses[name] = {item : price}
         print("Expense added")
     return
 

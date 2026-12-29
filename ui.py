@@ -52,12 +52,6 @@ def show_expenses(expenses:dict) -> None:
     
     
 
-def sum_per_person(expenses:dict, name:str) ->int:
-    sum = 0
-    for item , expense in expenses[name]:
-        sum += expense
-    return sum
-
 def show_expenses(expenses:dict) -> None:
    name = read_name()
    sum = sum_per_person(expenses, name)
@@ -66,7 +60,7 @@ def show_expenses(expenses:dict) -> None:
 
 
 
-def show_total_expenses(expenses:dict) -> int:
+def total_expenses(expenses:dict) -> int:
     expense_sum = 0
     for name in expenses:
         for expense in expenses[name]:
@@ -74,9 +68,7 @@ def show_total_expenses(expenses:dict) -> int:
     return expense_sum
 
 
-
-
-def handle_show_balance(expenses:dict):
+def show_balance(expenses:dict):
     participants = len(expenses)
     expense_sum = total_expenses(expenses)
     avrg_expense = expense_sum/participants
@@ -90,4 +82,14 @@ def handle_show_balance(expenses:dict):
         else:
             print(F"{name} is settled")
 
+def show_settle_up(expenses:dict):
+    print("Bonus, not written yet")
+
+
+
+def sum_per_person(expenses:dict, name:str) ->int:
+    sum = 0
+    for item , expense in expenses[name]:
+        sum += expense
+    return sum
 

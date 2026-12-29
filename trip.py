@@ -15,15 +15,6 @@ def handle_add_expense(expenses:dict):
         print("Expense added")
     return
 
-def is_name_in_trip(name:str , expenses:dict):
-    for key in expenses:
-        if key == name:
-            return True
-    return False
-
-def remove_expense(expenses:dict, name:str, item:str) -> None:
-    del expenses[name][item] 
-
 def handle_remove_expense(expenses:dict):
     name = read_name()
     item = read_item()
@@ -37,3 +28,10 @@ def handle_add_friend(expenses:dict):
     else:
         expenses[name] = ""
 
+
+
+def is_name_in_trip(name:str , expenses:dict):
+    return name in expenses
+
+def remove_expense(expenses:dict, name:str, item:str) -> None:
+    del expenses[name][item] 

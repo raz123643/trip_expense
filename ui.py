@@ -1,6 +1,6 @@
 def read_name():
     name = ""
-    while name.isdigit:
+    while name.isdigit():
         name = input("Name:")
     return name.capitalize
 

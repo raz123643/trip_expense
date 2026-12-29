@@ -2,7 +2,7 @@ def read_name():
     name = "1"
     while name.isdigit():
         name = input("Name:")
-    return name.capitalize()
+    return name.capitalize().strip()
 
 def read_expense_amount():
     expense = ""
@@ -14,7 +14,7 @@ def read_item():
     item = ""
     while item == "":
         item = input("For what item? ")
-    return item
+    return item.lower().strip()
 
 
 def menu():

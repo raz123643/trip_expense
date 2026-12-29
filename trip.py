@@ -20,6 +20,7 @@ def handle_remove_expense(expenses:dict):
     item = read_item()
     if name in expenses and item in expenses[name]:
         remove_expense(expenses, name, item)
+        print(f"{name}'s expense on {item} removed")
 
 def handle_add_friend(expenses:dict):
     name = read_name()

@@ -69,6 +69,9 @@ def total_expenses(expenses:dict) -> int:
 
 
 def show_balance(expenses:dict):
+    if participants == 0:
+            print("There are no users in the system.")
+            return    
     participants = len(expenses)
     expense_sum = total_expenses(expenses)
     avrg_expense = expense_sum/participants

@@ -7,7 +7,8 @@ def main():
     expenses = {}
     while True:
         menu()
-        choice = int(input())
+        choice = int(input("Choose: "))
+        print()
         if choice == 1:
             handle_add_friend(expenses)
         elif choice == 2:
@@ -23,11 +24,11 @@ def main():
         elif choice == 7:
             show_settle_up(expenses)  
         elif choice == 0:
-            print("Goodbye")
+            print("Goodbye. ")
             break
         
         else:
-            print("Invalid choice")
+            print("Invalid choice. ")
 
 if __name__ == "__main__":
     main()

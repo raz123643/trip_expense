@@ -66,7 +66,7 @@ def show_expenses(expenses:dict) -> None:
 
 
 
-def total_expenses(expenses:dict) -> int:
+def show_total_expenses(expenses:dict) -> int:
     expense_sum = 0
     for name in expenses:
         for expense in expenses[name]:
@@ -89,3 +89,5 @@ def handle_show_balance(expenses:dict):
             print(f"{name} owes  {dif}")
         else:
             print(F"{name} is settled")
+
+

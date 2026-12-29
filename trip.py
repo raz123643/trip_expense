@@ -30,10 +30,10 @@ def handle_remove_expense(expenses:dict):
     if name in expenses and item in expenses[name]:
         remove_expense(expenses, name, item)
 
-def handle_add_friend(expenses):
+def handle_add_friend(expenses:dict):
     name = read_name()
     if is_name_in_trip:
         print(f"{name} is in the trip already")
     else:
         expenses[name] = ""
-    return
+

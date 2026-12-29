@@ -49,6 +49,8 @@ def show_expenses(expenses:dict) -> None:
 
         print()
     print(f"Total expenses: {expense_sum}")
+    
+    
 
 def sum_per_person(expenses:dict, name:str) ->int:
     sum = 0
@@ -72,3 +74,18 @@ def total_expenses(expenses:dict) -> int:
     return expense_sum
 
 
+
+
+def handle_show_balance(expenses:dict):
+    participants = len(expenses)
+    expense_sum = total_expenses(expenses)
+    avrg_expense = expense_sum/participants
+    for name in expenses:
+        sum_one_person = sum_per_person(expenses, name)
+        dif = sum_one_person - avrg_expense
+        if dif > 0:
+            print(f"{name} gets {dif}")
+        elif dif < 0:
+            print(f"{name} owes  {dif}")
+        else:
+            print(F"{name} is settled")

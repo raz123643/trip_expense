@@ -37,3 +37,6 @@ def handle_add_friend(expenses):
     else:
         expenses[name] = ""
     return
+
+
+def total()

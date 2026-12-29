@@ -1,23 +1,24 @@
 def read_name():
-    name = ""
+    name = "1"
     while name.isdigit():
         name = input("Name:")
-    return name.capitalize
+    return name.capitalize()
 
 def read_expense_amount():
     expense = ""
-    while not expense.isdigit:
-        expense = input("Expense amount:")
+    while not expense.isdigit():
+        expense = input("Expense amount: ")
     return int(expense)
 
 def read_item():
     item = ""
     while item == "":
-        item = input("For what item?")
+        item = input("For what item? ")
     return item
 
 
 def menu():
+    print()
     print("===Trip expenses===")
     print("1. Add friend")
     print("2. Add new expense")

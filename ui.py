@@ -52,7 +52,7 @@ def show_expenses(expenses:dict) -> None:
 def show_total_expenses(expenses:dict) -> None:
    name = read_name()
    sum = sum_per_person(expenses, name)
-   print(f"{name} spended {sum} ILS. ")
+   print(f"{name} spent {sum} ILS. ")
 
 
 
@@ -79,7 +79,7 @@ def show_balance(expenses:dict):
         if dif > 0:
             print(f"{name} gets {dif}. ")
         elif dif < 0:
-            print(f"{name} owes {dif}. ")
+            print(f"{name} owes {abs(dif)}. ")
         else:
             print(F"{name} is settled. ")
 

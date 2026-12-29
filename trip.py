@@ -36,6 +36,10 @@ def handle_add_friend(expenses:dict):
         print(f"{name} is in the trip already")
     else:
         expenses[name] = ""
+<<<<<<< HEAD
     return
 
       
+=======
+    return
+>>>>>>> b1d8f63b46a6dd04345c00c7995fd0c3e01c0c67

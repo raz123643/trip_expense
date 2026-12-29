@@ -1,5 +1,9 @@
 from trip import handle_add_expense, handle_remove_expense, handle_add_friend
-from ui import handle_show_balance, menu
+<<<<<<< HEAD
+from ui import handle_show_balance, menu, show_total_expenses
+=======
+from ui import menu, show_expenses
+>>>>>>> b1d8f63b46a6dd04345c00c7995fd0c3e01c0c67
 
 expenses =   {"avi":{"bus":45 , "chips":100}, 
          "dani":{"driver":150,"turtle":1000}}
@@ -15,9 +19,9 @@ def main():
         elif choice == 3:  
             handle_remove_expense(expenses)
         elif choice == 4:  
-            handle_show_history(expenses)
+            show_expenses(expenses)
         elif choice == 5:
-            handle_show_total(expenses)
+            show_total_expenses(expenses)
         elif choice == 6:
             handle_show_balance(expenses)       
         elif choice == 7:

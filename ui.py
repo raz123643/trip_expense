@@ -2,7 +2,7 @@ def read_name():
     name = ""
     while name.isdigit:
         name = input("Name:")
-    return name
+    return name.capitalize
 
 def read_expense_amount():
     expense = ""

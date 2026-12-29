@@ -52,7 +52,11 @@ def show_expenses(expenses:dict) -> None:
     
     
 
+<<<<<<< HEAD
 def show_expenses(expenses:dict) -> None:
+=======
+def show_total_expenses(expenses:dict) -> None:
+>>>>>>> 27b2d4d38600374952cae5d4570a862851f2f068
    name = read_name()
    sum = sum_per_person(expenses, name)
    print(f"{name} payed {sum} ILS so far.")
@@ -84,6 +88,17 @@ def show_balance(expenses:dict):
 
 def show_settle_up(expenses:dict):
     print("Bonus, not written yet")
+
+
+
+def sum_per_person(expenses:dict, name:str) ->int:
+    sum = 0
+    for item , expense in expenses[name]:
+        sum += expense
+    return sum
+
+def show_settle_up(expenses:dict):
+    print("Bonus. not written yet")
 
 
 

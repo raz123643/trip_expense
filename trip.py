@@ -7,12 +7,12 @@ def handle_add_expense(expenses:dict):
         print("Name not found. ")
         return
     item = read_item()
-    price = read_expense_amount()
     if item in expenses[name]:
-        print("Expense already inserted. ")
-    else:
-        expenses[name] = {item : price}
-        print("Expense added. ")
+        print("Expense already inserted (Remove and add an new expense for updating). ")
+        return
+    price = read_expense_amount()
+    expenses[name] = {item : price}
+    print("Expense added. ")
     return
 
 def handle_remove_expense(expenses:dict):

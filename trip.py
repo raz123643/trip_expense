@@ -1,3 +1,5 @@
+from ui import read_name, read_item
+
 def handle_add_expense(expenses:dict):
     name = input("Who paid?")
     if not is_name_in_trip(name, expenses):
@@ -17,3 +19,12 @@ def is_name_in_trip(name:str , expenses:dict):
         if key == name:
             return True
     return False
+
+def remove_expense(expenses:dict, name:str, item:str) -> None:
+    del expenses[name][item] 
+
+def handle_remove_expense(expenses:dict):
+    name = read_name()
+    item = read_item()
+    if name in expenses and item in expenses[name]:
+        remove_expense(expenses, name, item)

@@ -1,5 +1,5 @@
-from trip import handle_add_expense
-from display import menu
+from trip import handle_add_expense, handle_remove_expense
+from ui import menu
 
 expenses =   {"avi":{"bus":45 , "chips":100}, 
          "dani":{"driver":150,"turtle":1000}}
@@ -8,7 +8,6 @@ def main():
     while True:
         menu()
         choice = int(input())
-
         if choice == 1:
             handle_add_friend(expenses)
         elif choice == 2:

@@ -1,13 +1,13 @@
 def read_name():
     name = "1"
     while name.isdigit():
-        name = input("Name:")
+        name = input("Name: ")
     return name.capitalize().strip()
 
 def read_expense_amount():
     expense = ""
     while not expense.isdigit():
-        expense = input("Expense amount: ")
+        expense = input("Expense amount: (a whole number)")
     return int(expense)
 
 def read_item():
@@ -31,16 +31,12 @@ def menu():
 
 
 
-expenses ={"david": {"bus":15, "car": 145, "hotel":550},
-     "avi": {"ski": 200, "flight":700}
- 
- }
 
 def show_expenses(expenses:dict) -> None:
     expense_sum = 0
     expense_number = 0
     for name in expenses:
-        print(f"{name} expenses:")
+        print(f"{name} expenses: ")
         expense_number = 1
 
         for expense in expenses[name]:
@@ -56,7 +52,7 @@ def show_expenses(expenses:dict) -> None:
 def show_total_expenses(expenses:dict) -> None:
    name = read_name()
    sum = sum_per_person(expenses, name)
-   print(f"{name} payed {sum} ILS so far.")
+   print(f"{name} spended {sum} ILS. ")
 
 
 
@@ -75,7 +71,7 @@ def show_balance(expenses:dict):
             return    
     participants = len(expenses)
     if participants == 0:
-        print("There are no users in the system.")
+        print("There are no users in the system. ")
         return
     
     expense_sum = total_expenses(expenses)
@@ -84,11 +80,11 @@ def show_balance(expenses:dict):
         sum_one_person = sum_per_person(expenses, name)
         dif = sum_one_person - avrg_expense
         if dif > 0:
-            print(f"{name} gets {dif}")
+            print(f"{name} gets {dif}. ")
         elif dif < 0:
-            print(f"{name} owes  {dif}")
+            print(f"{name} owes {dif}. ")
         else:
-            print(F"{name} is settled")
+            print(F"{name} is settled. ")
 
 def show_settle_up(expenses:dict):
     print("Bonus, not written yet")

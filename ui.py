@@ -7,7 +7,7 @@ def read_name():
 def read_expense_amount():
     expense = ""
     while not expense.isdigit():
-        expense = input("Expense amount: (a whole number)")
+        expense = input("Expense amount (a whole number): ")
     return int(expense)
 
 def read_item():

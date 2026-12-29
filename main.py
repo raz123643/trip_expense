@@ -4,7 +4,7 @@ from display import menu
 def main():
     while True:
         menu()
-        choice = input()
+        choice = int(input())
         if choice == 1:
             handle_users()
         elif choice == 2:

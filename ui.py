@@ -89,13 +89,13 @@ def show_balance(expenses:dict):
 
 
 def show_settle_up(expenses:dict):
-    print("Bonus. not written yet")
+    print("Bonus. Not written yet. ")
 
 
 
 def sum_per_person(expenses:dict, name:str) ->int:
     sum = 0
-    for item , expense in expenses[name]:
+    for item , expense in expenses[name].items():
         sum += expense
     return sum
 

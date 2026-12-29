@@ -69,3 +69,5 @@ def handle_show_balance(expenses:dict):
             print(f"{name} owes  {dif}")
         else:
             print(F"{name} is settled")
+
+

@@ -1,5 +1,5 @@
 from trip import handle_add_expense, handle_remove_expense, handle_add_friend
-from ui import menu
+from ui import handle_show_balance, menu
 
 expenses =   {"avi":{"bus":45 , "chips":100}, 
          "dani":{"driver":150,"turtle":1000}}

@@ -52,11 +52,7 @@ def show_expenses(expenses:dict) -> None:
     
     
 
-<<<<<<< HEAD
-def show_expenses(expenses:dict) -> None:
-=======
 def show_total_expenses(expenses:dict) -> None:
->>>>>>> 27b2d4d38600374952cae5d4570a862851f2f068
    name = read_name()
    sum = sum_per_person(expenses, name)
    print(f"{name} payed {sum} ILS so far.")

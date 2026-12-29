@@ -19,9 +19,15 @@ def read_item():
 
 def menu():
     print("===Trip expenses===")
-    print("1. Current balance")
-    print("2. New expense")
-    #Bonus: print("3. Payments history")
+    print("1. Add friend")
+    print("2. Add new expense")
+    print("3. Remove expense")
+    print("4. Show expenses history")
+    print("5. Show total expenses")
+    print("6. Show balance")
+    print("7. Settle up")
+    print("0. Exit")
+
 
 
 expenses ={"david": {"bus":15, "car": 145, "hotel":550},

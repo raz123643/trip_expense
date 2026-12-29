@@ -2,14 +2,13 @@ from trip import handle_add_expense, handle_remove_expense, handle_add_friend
 from ui import menu, show_balance, show_settle_up, show_expenses, show_total_expenses
 
 
-expenses =   {"avi":{"bus":45 , "chips":100}, 
-         "dani":{"driver":150,"turtle":1000}}
 
 def main():
     expenses = {}
     while True:
         menu()
-        choice = int(input())
+        choice = int(input("Choose: "))
+        print()
         if choice == 1:
             handle_add_friend(expenses)
         elif choice == 2:
@@ -25,10 +24,10 @@ def main():
         elif choice == 7:
             show_settle_up(expenses)  
         elif choice == 0:
-            print("Goodbye")
+            print("Goodbye. ")
             break
         else:
-            print("Invalid choice")
+            print("Invalid choice. ")
 
 if __name__ == "__main__":
     main()

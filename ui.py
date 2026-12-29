@@ -1,7 +1,7 @@
 def read_name():
     name = "1"
     while name.isdigit():
-        name = input("Name: ")
+        name = input("Name (must contain a letter): ")
     return name.capitalize().strip()
 
 def read_expense_amount():

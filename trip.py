@@ -23,11 +23,11 @@ def handle_remove_expense(expenses:dict):
 
 def handle_add_friend(expenses:dict):
     name = read_name()
-    if is_name_in_trip:
+    if name in expenses:
         print(f"{name} is in the trip already")
     else:
         expenses[name] = ""
-
+        print(f"{name} added")
 
 
 def is_name_in_trip(name:str , expenses:dict):

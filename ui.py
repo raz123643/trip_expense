@@ -1,20 +1,4 @@
-def read_name():
-    name = "1"
-    while name.isdigit():
-        name = input("Name (must contain a letter): ")
-    return name.capitalize().strip()
-
-def read_expense_amount():
-    expense = ""
-    while not expense.isdigit():
-        expense = input("Expense amount (a positive whole number): ")
-    return int(expense)
-
-def read_item():
-    item = ""
-    while item == "":
-        item = input("For what item? ")
-    return item.lower().strip()
+from trip import sum_per_person, read_item, read_expense_amount, read_name, total_expenses
 
 
 def menu():
@@ -52,17 +36,8 @@ def show_expenses(expenses:dict) -> None:
 def show_total_expenses(expenses:dict) -> None:
    name = read_name()
    sum = sum_per_person(expenses, name)
-   print(f"{name} spent {sum} ILS. ")
+   print(f"{name} spended {sum} ILS. ")
 
-
-
-
-def total_expenses(expenses:dict) -> int:
-    expense_sum = 0
-    for name in expenses:
-        for expense in expenses[name]:
-            expense_sum += expenses[name][expense] 
-    return expense_sum
 
 
 def show_balance(expenses:dict):
@@ -79,7 +54,7 @@ def show_balance(expenses:dict):
         if dif > 0:
             print(f"{name} gets {dif}. ")
         elif dif < 0:
-            print(f"{name} owes {abs(dif)}. ")
+            print(f"{name} owes {dif}. ")
         else:
             print(F"{name} is settled. ")
 
@@ -88,20 +63,8 @@ def show_settle_up(expenses:dict):
 
 
 
-def sum_per_person(expenses:dict, name:str) ->int:
-    sum = 0
-    for item , expense in expenses[name]:
-        sum += expense
-    return sum
-
 def show_settle_up(expenses:dict):
     print("Bonus. Not written yet. ")
 
 
-
-def sum_per_person(expenses:dict, name:str) ->int:
-    sum = 0
-    for item , expense in expenses[name].items():
-        sum += expense
-    return sum
 

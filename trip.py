@@ -37,7 +37,7 @@ def handle_add_expense(expenses:dict):
         print("Expense already inserted (Remove and add an new expense for updating). ")
         return
     price = read_expense_amount()
-    expenses[name] = price
+    expenses[name][item] = price
     print("Expense added. ")
     return
 
@@ -74,3 +74,4 @@ def sum_per_person(expenses:dict, name:str) ->int:
 
 def settel(expenses:dict) -> int:
     for name in expenses:
+        pass
